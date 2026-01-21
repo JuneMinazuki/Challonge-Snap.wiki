@@ -5,10 +5,11 @@ For the bot to function correctly, ensure the following permissions are granted 
 - `applications.commands`
 
 ## Bot Permissions
-| Permission          | Reason                                                     |
-| :---                | :---                                                       |
-| **View Channels**   | To read commands                                           |
-| **Send Messages**   | To post bracket images                                     |
-| **Manage Messages** | To replace/edit previous bracket posts during auto-updates |
-| **Attach Files**    | To upload the rendered bracket                             |
-| **Embed Links**     | For cleaner status and info messages                       |
+To function correctly with all features, the bot requires the following permissions as configured in the Discord Developer Portal:
+
+- View Channels
+- Send Messages
+- Send Messages in Threads
+- Manage Messages
+- Attach Files
+- Read Message History
