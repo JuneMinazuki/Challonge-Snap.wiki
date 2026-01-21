@@ -5,7 +5,9 @@ Challonge-Snap is a self-hosted bot. You will need a machine (Local PC, VPS, or 
 1. **Python 3.14+:** The bot utilizes features from the latest Python versions
 2. **Discord Bot Token:** Created via the [Discord Developer Portal](https://discord.com/developers/applications)
 
-**Optionial:**
+<br>
+
+**Optional:**
 1. **Challonge API Key:** Found in your [Challonge Developer Settings](https://challonge.com/settings/developer) (Required for auto-update feature)
 
 ## Setup Steps
